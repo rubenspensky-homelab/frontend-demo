@@ -15,7 +15,7 @@ Production-shaped Vite + React + TypeScript demo with OIDC login, protected back
 
 ## Demo Script
 
-1. Open the app and review the environment badges.
+1. Open the app and review the environment badges
 2. Login with OIDC from the authentication panel.
 3. Open `/api` and run public endpoints.
 4. Run protected endpoints such as `/me` or `/auth/test` after login.
